@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OddEvenSort_MPI.vcxproj" Id="cd824dbf-eeea-428b-992f-ff66992358e2" />
+</Solution>

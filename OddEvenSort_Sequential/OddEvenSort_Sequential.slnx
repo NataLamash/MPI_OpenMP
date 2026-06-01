@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OddEvenSort_Sequential.vcxproj" Id="ad8c170a-33ca-49d0-a7ed-5e408c0604ee" />
+</Solution>
